@@ -3,7 +3,7 @@
 		{ "id": "workbench.view.explorer" },
 		{ "id": "workbench.view.search" },
 		{ "id": "workbench.view.scm", "hidden": true },
-		{ "id": "workbench.view.debug", "hidden": true },
+		{ "id": "workbench.view.debug" },
 		{ "id": "workbench.view.extensions" },
 		{ "id": "workbench.view.extension.bbcmicrobit-micropython" },
 		{ "id": "workbench.view.extension.bbcmicrobit-cpp" },

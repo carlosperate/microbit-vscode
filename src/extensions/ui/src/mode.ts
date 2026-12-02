@@ -33,6 +33,8 @@ export const modeContainer = (mode: Mode): string => CONTAINERS[mode];
 export const modePins = (mode: Mode): Record<string, boolean> => ({
 	[CONTAINERS.micropython]: mode === 'micropython',
 	[CONTAINERS.cpp]: mode === 'cpp',
+	// Only C++ has a debugger.
+	'workbench.view.debug': mode === 'cpp',
 });
 
 /**

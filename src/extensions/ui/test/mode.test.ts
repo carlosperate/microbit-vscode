@@ -22,14 +22,19 @@ describe('modeTheme', () => {
 describe('modePins', () => {
 	// Unpinned, the other language stays listed, unticked, in the activity bar's menu.
 	it('pins the mode language and unpins the other one', () => {
-		expect(modePins('micropython')).toEqual({
+		expect(modePins('micropython')).toMatchObject({
 			'workbench.view.extension.bbcmicrobit-micropython': true,
 			'workbench.view.extension.bbcmicrobit-cpp': false,
 		});
-		expect(modePins('cpp')).toEqual({
+		expect(modePins('cpp')).toMatchObject({
 			'workbench.view.extension.bbcmicrobit-micropython': false,
 			'workbench.view.extension.bbcmicrobit-cpp': true,
 		});
+	});
+
+	it('pins Run and Debug in C++ mode only', () => {
+		expect(modePins('cpp')['workbench.view.debug']).toBe(true);
+		expect(modePins('micropython')['workbench.view.debug']).toBe(false);
 	});
 });
 
